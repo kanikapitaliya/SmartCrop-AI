@@ -1,0 +1,62 @@
+[
+  {
+    "feature": "District_Pune",
+    "importance": 0.5436
+  },
+  {
+    "feature": "District_Ludhiana",
+    "importance": 0.3531
+  },
+  {
+    "feature": "District_Lucknow",
+    "importance": 0.353
+  },
+  {
+    "feature": "District_Nashik",
+    "importance": 0.3155
+  },
+  {
+    "feature": "District_Kolkata",
+    "importance": 0.2609
+  },
+  {
+    "feature": "District_Madurai",
+    "importance": 0.2506
+  },
+  {
+    "feature": "District_Almora",
+    "importance": 0.2425
+  },
+  {
+    "feature": "District_Jalandhar",
+    "importance": 0.2092
+  },
+  {
+    "feature": "District_Nainital",
+    "importance": 0.2004
+  },
+  {
+    "feature": "District_Varanasi",
+    "importance": 0.2002
+  },
+  {
+    "feature": "District_Dehradun",
+    "importance": 0.189
+  },
+  {
+    "feature": "District_Tiruchirappalli",
+    "importance": 0.1689
+  },
+  {
+    "feature": "District_Amritsar",
+    "importance": 0.1605
+  },
+  {
+    "feature": "Crop_Type_Maize",
+    "importance": 0.1562
+  },
+  {
+    "feature": "Crop_Type_Sugarcane",
+    "importance": 0.1518
+  }
+]

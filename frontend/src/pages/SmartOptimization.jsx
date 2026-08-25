@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import SustainabilityGauge from '../components/SustainabilityGauge';
-import { generateRecommendations } from '../services/api';
 import { Droplets, FlaskConical, Bug, Sprout, Award, Info, ArrowLeft } from 'lucide-react';
 
 export default function SmartOptimization({ sharedPredictionData, setActiveTab }) {
@@ -198,9 +197,8 @@ export default function SmartOptimization({ sharedPredictionData, setActiveTab }
                   <td>{r.historical_max_yield} t/ha</td>
                   <td>
                     <span
-                      className={`badge ${
-                        r.suitability_tier === 'High' ? 'badge-success' : (r.suitability_tier === 'Moderate' ? 'badge-warning' : 'badge-neutral')
-                      }`}
+                      className={`badge ${r.suitability_tier === 'High' ? 'badge-success' : (r.suitability_tier === 'Moderate' ? 'badge-warning' : 'badge-neutral')
+                        }`}
                     >
                       {r.suitability_tier} Suitability
                     </span>

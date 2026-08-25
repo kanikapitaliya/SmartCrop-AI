@@ -1,0 +1,23 @@
+{
+  "best_model": "Linear Regression",
+  "split_type": "time_aware (Train <=2021, Test >=2022)",
+  "metrics": {
+    "Linear Regression": {
+      "MAE": 1.8488,
+      "RMSE": 2.1351,
+      "R2": -0.0129
+    },
+    "Random Forest": {
+      "MAE": 1.8586,
+      "RMSE": 2.1401,
+      "R2": -0.0177
+    },
+    "Gradient Boosting": {
+      "MAE": 1.8752,
+      "RMSE": 2.1707,
+      "R2": -0.047
+    }
+  },
+  "train_samples": 5760,
+  "test_samples": 2160
+}
