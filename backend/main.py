@@ -1,5 +1,6 @@
 import sys
 import os
+import json
 
 # Ensure project root is in sys.path so backend module resolution works regardless of entry command
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
